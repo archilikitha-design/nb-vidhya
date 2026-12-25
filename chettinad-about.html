@@ -307,6 +307,70 @@ footer{
     }
 }
 </style>
+<style>
+@media screen and (max-width: 768px) {
+
+    .overview-section {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 18px !important;
+    }
+
+    .overview-container {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 15px !important;
+    }
+
+    .overview-text {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .overview-video {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .overview-video video {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: auto !important;
+        display: block !important;
+    }
+}
+</style>
+<style>
+.overview-video {
+    width: 100% !important;
+    max-width: 500px;
+    margin: 15px auto;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.overview-video video {
+    width: 100% !important;
+    height: 220px !important;
+    object-fit: cover;
+    display: block;
+    border-radius: 15px;
+}
+
+@media (max-width: 768px) {
+    .overview-container {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+    }
+
+    .overview-video video {
+        height: 180px !important;
+    }
+}
+</style>
 </head>
 
 <body>
