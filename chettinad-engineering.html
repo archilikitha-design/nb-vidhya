@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Engineering | Chettinad University</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f5ff;
+    color: #171323;
+}
+
+header {
+    background: linear-gradient(
+        135deg, #7255e9, #4931b5
+    );
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 25px;
+}
+
+.back {
+    display: inline-block;
+    background: #7255e9;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin-bottom: 25px;
+}
+
+h2 {
+    text-align: center;
+    color: #7255e9;
+    margin-bottom: 25px;
+}
+
+.courses {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px #00000018;
+    border-bottom: 5px solid #7255e9;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.details {
+    padding: 20px;
+}
+
+.details h3 {
+    color: #7255e9;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.details p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #7255e9;
+    color: white;
+    margin-top: 30px;
+}
+
+@media(max-width: 650px) {
+    .courses {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Chettinad University</h1>
+    <p>Engineering & Technology</p>
+</header>
+
+<div class="container">
+
+<a class="back" href="chettinad.html">
+    ← Back to University
+</a>
+
+<h2>Engineering Courses</h2>
+
+<div class="courses">
+
+<div class="card">
+    <img src="chettinad-mbbs.jpg" alt="MBBS">
+    <div class="details">
+        <h3>MBBS</h3>
+        <p>Study human anatomy, medical sciences
+        and patient care through clinical training.</p>
+        <p><b>Duration:</b> 5.5 Years</p>
+    </div>
+</div>
+
+<div class="card">
+    <img src="chettinad-aiml.jpg" alt="AI ML">
+    <div class="details">
+        <h3>B.Tech CSE (AI & ML)</h3>
+        <p>Explore artificial intelligence and
+        machine learning. Learn to develop
+        intelligent computer systems.</p>
+        <p><b>Duration:</b> 4 Years</p>
+    </div>
+</div>
+
+<div class="card">
+    <img src="chettinad-ece.jpeg" alt="ECE">
+    <div class="details">
+        <h3>B.Tech ECE</h3>
+        <p>Study electronics, communication
+        systems and circuit design. Learn
+        modern electronic technologies.</p>
+        <p><b>Duration:</b> 4 Years</p>
+    </div>
+</div>
+
+<div class="card">
+    <img src="chettinad-aids.jpg" alt="AI Data Science">
+    <div class="details">
+        <h3>B.Tech AI & Data Science</h3>
+        <p>Learn data analysis, machine learning
+        and predictive modelling. Understand
+        how data supports smart decisions.</p>
+        <p><b>Duration:</b> 4 Years</p>
+    </div>
+</div>
+
+</div>
+</div>
+
+<footer>
+    NB Vidhya | Educational Consultancy
+    <br>
+    KNOWLEDGE.GUIDANCE.GROWTH
+</footer>
+
+</body>
+</html>

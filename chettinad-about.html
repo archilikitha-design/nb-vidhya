@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About Chettinad University | NB Vidhya</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    color:#171323;
+    background:
+    linear-gradient(
+    rgba(255,255,255,0.80),
+    rgba(255,255,255,0.90)),
+    url("background4.jpg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+header{
+    background:linear-gradient(135deg,#7255e9,#4328a0);
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    font-size:34px;
+    margin-bottom:8px;
+}
+
+header p{
+    font-size:17px;
+}
+
+.hero{
+    text-align:center;
+    padding:35px 15px;
+}
+
+.hero h2{
+    font-size:36px;
+    color:#4328a0;
+}
+
+.hero p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+.main-photo{
+    width:100%;
+    height:380px;
+    object-fit:cover;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+.info{
+    background:white;
+    padding:25px;
+    margin-top:25px;
+    border-radius:20px;
+    border-left:6px solid #7255e9;
+    box-shadow:0 5px 15px rgba(0,0,0,0.12);
+}
+
+.info h2{
+    color:#4328a0;
+    margin-bottom:15px;
+    font-size:25px;
+}
+
+.info p{
+    font-size:17px;
+    line-height:1.8;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.grid .info{
+    margin-top:20px;
+}
+
+.stats{
+    text-align:center;
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    border-top:5px solid #7255e9;
+    box-shadow:0 5px 15px rgba(0,0,0,0.12);
+}
+
+.stats h2{
+    color:#7255e9;
+    font-size:32px;
+}
+
+.stats p{
+    margin-top:8px;
+    font-size:17px;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+    margin-top:25px;
+}
+
+ul{
+    padding-left:22px;
+    line-height:2;
+    font-size:17px;
+}
+
+.back{
+    text-align:center;
+    margin:35px 0;
+}
+
+.back a{
+    display:inline-block;
+    background:#7255e9;
+    color:white;
+    padding:14px 28px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.back a:hover{
+    background:#4328a0;
+}
+
+footer{
+    background:#4328a0;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:600px){
+
+    .grid{
+        grid-template-columns:1fr;
+    }
+
+    .stats-grid{
+        grid-template-columns:1fr;
+    }
+
+    .main-photo{
+        height:220px;
+    }
+
+    .hero h2{
+        font-size:26px;
+    }
+
+    header h1{
+        font-size:25px;
+    }
+}
+<div class="video-box">
+    <video controls playsinline>
+        <source src="chettinad-campus.mp4" type="video/mp4">
+    </video>
+</div>
+
+<style>
+.video-box {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 6px;
+    background: linear-gradient(135deg, #7255e9, #bcaaff);
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(114, 85, 233, 0.25);
+}
+
+.video-box video {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 16px;
+}
+</style>
+
+</style>
+<style>
+.video-box {
+    width: 75%;
+    max-width: 750px;
+    margin: 20px auto;
+    padding: 15px;
+    background: linear-gradient(135deg, #7255e9, #d9ceff);
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(114,85,233,0.3);
+}
+
+.video-box video {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 15px;
+}
+
+@media (max-width: 600px) {
+    .video-box {
+        width: 95%;
+    }
+}
+.overview-section {
+    padding: 25px;
+    margin: 25px auto;
+    max-width: 1200px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.10);
+}
+
+.overview-section h2 {
+    color: #7255e9;
+    margin-bottom: 20px;
+}
+
+.overview-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: center;
+}
+
+.overview-text h3 {
+    color: #171323;
+    font-size: 23px;
+}
+
+.overview-text p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #333;
+}
+
+.overview-video {
+    width: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.overview-video video {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: none;
+}
+
+@media (max-width: 768px) {
+    .overview-container {
+        grid-template-columns: 1fr;
+    }
+}
+.overview-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.overview-text {
+    flex: 1;
+}
+
+.overview-video {
+    width: 280px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.overview-video video {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+}
+.overview-section {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 25px;
+    background: white;
+    border-radius: 20px;
+}
+
+.overview-section h2 {
+    color: #7255e9;
+    flex: 1;
+}
+
+.overview-section video {
+    width: 55%;
+    height: auto;
+    display: block;
+    border-radius: 15px;
+}
+
+@media screen and (max-width: 768px) {
+    .overview-section {
+        flex-direction: column;
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .overview-section video {
+        width: 100%;
+        height: auto;
+    }
+}
+@media screen and (max-width: 768px) {
+
+    .overview-content {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .overview-text {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .overview-video {
+        width: 100%;
+    }
+
+    .overview-video video {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Chettinad University</h1>
+    <p>NB Vidhya | Educational Consultancy</p>
+</header>
+
+<section class="hero">
+    <h2>📖 About Chettinad University</h2>
+    <p>Chettinad Academy of Research and Education (CARE)</p>
+</section>
+
+<section class="overview-section">
+
+    <h2>University Overview</h2>
+
+    <div class="overview-container">
+
+        <div class="overview-text">
+            <h3>About Chettinad University</h3>
+
+            <p>
+                Chettinad Academy of Research and Education
+                is a university located in Tamil Nadu.
+                It offers education in various fields
+                with a focus on practical learning,
+                research and student development.
+            </p>
+
+            <p>
+                The university provides students with
+                academic facilities, laboratories,
+                libraries and opportunities to develop
+                their professional skills.
+            </p>
+        </div>
+
+        <div class="overview-video">
+            <video controls playsinline preload="metadata">
+                <source src="chettinad-campus.mp4"
+                        type="video/mp4">
+            </video>
+        </div>
+
+    </div>
+
+</section>
+
+    <div class="stats-grid">
+
+        <div class="stats">
+            <h2>2008</h2>
+            <p>Established</p>
+        </div>
+
+        <div class="stats">
+            <h2>A++</h2>
+            <p>NAAC Accreditation</p>
+        </div>
+
+        <div class="stats">
+            <h2>CARE</h2>
+            <p>Deemed University</p>
+        </div>
+
+    </div>
+
+    <div class="grid">
+
+        <div class="info">
+            <h2>🎯 Vision</h2>
+
+            <p>
+            To provide transformative education and
+            develop responsible, compassionate and
+            globally aware individuals.
+            </p>
+        </div>
+
+        <div class="info">
+            <h2>🚀 Mission</h2>
+
+            <p>
+            To support quality education, innovative
+            research, professional development and
+            meaningful contributions to society.
+            </p>
+        </div>
+
+        <div class="info">
+            <h2>🎓 Academic Areas</h2>
+
+            <ul>
+                <li>Medicine</li>
+                <li>Nursing</li>
+                <li>Allied Health Sciences</li>
+                <li>Pharmacy</li>
+                <li>Physiotherapy</li>
+                <li>Architecture</li>
+                <li>Law</li>
+                <li>Commerce</li>
+            </ul>
+        </div>
+
+        <div class="info">
+            <h2>⭐ University Highlights</h2>
+
+            <ul>
+                <li>Deemed-to-be University</li>
+                <li>NAAC A++ accreditation</li>
+                <li>Research facilities</li>
+                <li>Professional education</li>
+                <li>Student support</li>
+                <li>Career guidance</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="info">
+        <h2>📍 University Location</h2>
+
+        <p>
+        Chettinad Health City,<br>
+        Rajiv Gandhi Salai, Kelambakkam,<br>
+        Chengalpattu District,<br>
+        Tamil Nadu – 603103, India.
+        </p>
+    </div>
+
+    <div class="info">
+        <h2>🌐 Official Website</h2>
+
+        <p>
+        <a href="https://care.edu.in/"
+        target="_blank"
+        style="color:#7255e9;">
+        Visit Official University Website
+        </a>
+        </p>
+    </div>
+
+    <div class="back">
+        <a href="chettinad.html">
+        ← Back to Chettinad
+        </a>
+    </div>
+
+</div>
+
+<footer>
+    NB Vidhya | KNOWLEDGE.GUIDANCE.GROWTH
+</footer>
+
+</body>
+</html>
