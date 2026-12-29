@@ -248,7 +248,7 @@ document.getElementById("enquiryForm")
     "Sending...";
 
     emailjs.sendForm(
-        "service_963kpp8",
+        "service_htg4gld",
         "template_ldv0uyt",
         this
     ).then(function() {
@@ -261,7 +261,7 @@ document.getElementById("enquiryForm")
     }, function(error) {
 
         document.getElementById("status").textContent =
-        "Submission failed. Please try again.";
+        "Failed: " + (error.text || error.message || "Unknown error");
 
     });
 });
